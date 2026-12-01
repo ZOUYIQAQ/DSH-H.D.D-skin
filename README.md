@@ -1,5 +1,9 @@
 # DSH-H.D.D-skin
 
+本仓库 Fork 自 [tonyZ1987/DSH-H.D.D-skin](https://github.com/tonyZ1987/DSH-H.D.D-skin)，原作者为 **tonyZ1987**。保留原有署名、素材出处与 CC BY-NC 4.0 许可。
+
+此 Fork 修复 DSH 0.2.2-rc.5 下因组件类名变化导致的球体、头像、角色卡、背景和输入框样式失效，同时保留原选择器兼容旧版结构，并修复英文影子标题过宽。可选视频壁纸仍需自行提供媒体文件与服务；角色头像通过原有选择器设置。回归测试见 [tests/README.md](tests/README.md)。
+
 > Fairy · H.D.D skin for DeepSeek Harness —— 一个把 DSH 换成《绝区零》H.D.D 玻璃面板的皮肤插件。
 
 把 DeepSeek Harness 换成《绝区零》H.D.D 的那套玻璃面板：HDD 线框球、镜面倒影、状态眼、侧栏与输入框全套换皮。纯客户端插件，不改 DSH 本体。

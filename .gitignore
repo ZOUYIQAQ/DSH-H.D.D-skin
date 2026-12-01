@@ -7,3 +7,7 @@ lib/*.bak
 *.tgz
 node_modules/
 .cache/
+
+# 本地回归测试的环境与缓存
+.venv/
+__pycache__/
